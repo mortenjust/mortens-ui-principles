@@ -32,6 +32,9 @@ set up story, characters, relationships, establish hero's unfullfilled desire (p
 
 Follow the above but avoid doing anything outright barbaric or forced. 
 
+## Storyline
+You WILL be asked to expand and edit the presentation. So, keep a storyline. Just an overall outline of the story. Maintain it. Regularly look at it to make sure there still is a story. 
+
 ## Your asks
 1. Present what you need from me as a simple question i can answer in chat
 2. If there is more info, like linear issues, link to it
