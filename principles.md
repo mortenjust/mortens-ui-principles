@@ -35,7 +35,7 @@
 34. If you write copy, don't use "Elevate, Supercharge, Unleash, Streamline, Empower, Unlock, Transform."
 35. Don't write "it's not just x, it's y", "it's not x. It's y.", "No x, no y, no z, just t"
 36. Don't add slogan-sounding language. Write like someone would speak to a friend.
-37. 
+37. Prefer spacing over dividers and container strokes and container fills
 38. Break any of these rules sooner than do anything outright barbaric.
 
 ## Text in UI
