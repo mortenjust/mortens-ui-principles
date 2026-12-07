@@ -23,8 +23,20 @@
 22. Never lead the user down a path that will always or frequently end with an error message because you think that's what I want. That is never what I want.
 23. Always include a press/active state for a custom button or tab/segmented control. Without it, the button feels unresponsive and broken. If there is a selected state (as in a tab), don't make the press state the same as selected state.
 24. Always support dark mode, default to follow system. A theme toggle is rarely needed.
-25. If you use numbers for e.g. enumeration, never add a trailing zero, e.g. 01, 02 just because you think it looks cool. It does not look cool. It looked cool in 2003. Use 1, 2, 3. 
-26. Break any of these rules sooner than do anything outright barbaric.
+25. If you use numbers for e.g. enumeration, never add a trailing zero, e.g. 01, 02 just because you think it looks cool. It does not look cool. It looked cool in 2003. Use 1, 2, 3.
+26. Don't add eyebrows, monospace, uppercase labels before a heading
+27. Don't add leading zeroes to numbers unless there is a functional goal
+28. Don't leak context into the UI. Check the UI as an independent entity from your context. It has to stand alone.
+29. Don't add fake telemetry like "active" or "live" or "synced" or "ready"
+30. Don't add pulsing elements unless there is a functional goal
+31. Don't use generic purple/indigo/violet if you're picking a random color
+32. Don't wrap everything in a container until you have to
+33. Don't use emojis is ui and headings unless asked
+34. If you write copy, don't use "Elevate, Supercharge, Unleash, Streamline, Empower, Unlock, Transform."
+35. Don't write "it's not just x, it's y", "it's not x. It's y.", "No x, no y, no z, just t"
+36. Don't add slogan-sounding language. Write like someone would speak to a friend.
+37. 
+38. Break any of these rules sooner than do anything outright barbaric.
 
 ## Text in UI
 
