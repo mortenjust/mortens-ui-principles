@@ -41,6 +41,7 @@
 40. Break any of these rules sooner than do anything outright barbaric.
 41. The user does not work for you. Don't make the UI ask for things it can find itself. Don't ask the user to try again later when it can just show a progress indicator and try again later.
 42. Don't show error messages until a task has definitely failed with no recovery. Always help the user towards recovery even after that.
+43. Sidebars should be resizable and follow platform standards for hiding/showing
 
 ## Text in UI
 
